@@ -1,2 +1,3 @@
 Hello git, I am learning!
 second line
+second edition in first
