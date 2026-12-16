@@ -32,6 +32,6 @@ git push
 
 ## About Me
 
-- I am a **sofware QA Engineer** learning to Use **Github**.
+- I am a **software QA Engineer** learning to Use **Github**.
   
 [My linkedin profile] (https://www.linkedin.com/in/naveen-b-0660b1180/)
