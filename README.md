@@ -22,7 +22,7 @@ git push
 
 - [x] Set up SSH
 - [x] First push
-- [ ] Open my first Pull Request
+- [x] Open my first Pull Request
 
 ## Resources
 
