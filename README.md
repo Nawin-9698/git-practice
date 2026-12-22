@@ -35,3 +35,8 @@ git push
 - I am a **software QA Engineer** learning to Use **Github**.
   
 [My linkedin profile](https://www.linkedin.com/in/naveen-b-0660b1180/)
+
+## Testing Checklist
+- [] Changes reviewed
+- [] No typos
+
