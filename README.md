@@ -37,7 +37,7 @@ git push
 [My linkedin profile](https://www.linkedin.com/in/naveen-b-0660b1180/)
 
 ## Testing Checklist
-- [] Changes reviewed
-- [] No typos
+- [ ] Changes reviewed
+- [ ] No typos
 
-- [] All line work
+- [ ] All links work
