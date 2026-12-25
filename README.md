@@ -8,6 +8,7 @@ My practice repo for learning **Git** and **GitHub**.
 - Branches and merging
 - Fixing merge conflicts
 - Pushing, pulling and cloning with GitHub
+- Issues and GitHub Flow
 
 ## Useful commands
 
